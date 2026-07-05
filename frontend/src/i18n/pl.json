@@ -1,0 +1,210 @@
+{
+  "nav": {
+    "dashboard": "Panel",
+    "shows": "Seriale",
+    "movies": "Filmy",
+    "upcoming": "Nadchodzące",
+    "discover": "Odkryj",
+    "stats": "Statystyki",
+    "search": "Szukaj",
+    "notifications": "Powiadomienia",
+    "settings": "Ustawienia",
+    "search_placeholder": "Szukaj seriali i filmów..."
+  },
+  "common": {
+    "loading": "Ładowanie...",
+    "add": "+ Dodaj",
+    "open": "Otwórz",
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "edit": "Edytuj",
+    "delete": "Usuń",
+    "sort": "Sortuj:",
+    "filter": "Filtruj...",
+    "min": "min",
+    "episodes_short": "odc.",
+    "follow": "Obserwuj",
+    "following": "Obserwowany",
+    "watched": "Obejrzany",
+    "mark_watched": "Oznacz jako obejrzany"
+  },
+  "time": {
+    "today": "dzisiaj",
+    "yesterday": "wczoraj",
+    "days_ago": "{n} dni temu",
+    "in_days": "za {n} dni",
+    "today_short": "Dziś",
+    "tomorrow": "Jutro"
+  },
+  "dashboard": {
+    "next_to_watch": "Następne do obejrzenia",
+    "recently_watched": "Ostatnio obejrzane",
+    "not_started": "Nie zaczęte",
+    "movies_to_watch": "Filmy do obejrzenia",
+    "upcoming_movies": "Nadchodzące filmy",
+    "empty": "Brak danych. Dodaj seriale i filmy przez wyszukiwarkę!"
+  },
+  "shows": {
+    "sort_episodes": "Najczęściej oglądane",
+    "sort_name": "A-Z",
+    "sort_date": "Ostatnio dodane",
+    "sort_rating": "Ocena TMDB",
+    "empty": "Brak seriali"
+  },
+  "movies": {
+    "sort_name": "A-Z",
+    "sort_my_rating": "Moja ocena",
+    "sort_tmdb_rating": "Ocena TMDB",
+    "sort_date_watched": "Data obejrzenia",
+    "empty": "Brak filmów"
+  },
+  "showDetail": {
+    "episodes_watched": "{n} odcinków obejrzanych",
+    "next_episode": "Następny odcinek:",
+    "seasons": "Sezony",
+    "season": "Sezon {n}",
+    "episodes_progress": "{watched}/{total} odcinków",
+    "loading_episodes": "Ładowanie odcinków...",
+    "watched_on": "Obejrzano: {date}",
+    "episode": "Odcinek {n}"
+  },
+  "movieDetail": {
+    "my_rating": "Moja ocena:",
+    "my_emotions": "Moje emocje:",
+    "director": "Reżyser:",
+    "watched_on": "Obejrzano: {date}",
+    "rewatched": "Obejrzany {n}x",
+    "mark_watched": "Oznacz jako obejrzany"
+  },
+  "discover": {
+    "title": "Odkryj",
+    "trending": "Na czasie",
+    "popular": "Popularne",
+    "more_trending": "Więcej na czasie"
+  },
+  "stats": {
+    "title": "Statystyki",
+    "shows": "Seriali",
+    "followed": "Śledzonych",
+    "episodes": "Odcinków",
+    "watch_time": "Czas oglądania",
+    "movies": "Filmów",
+    "watched": "Obejrzanych",
+    "rewatched": "Ponownie obejrzanych",
+    "status_title": "Status seriali",
+    "top_genres": "Najpopularniejsze gatunki",
+    "top_shows": "Top seriale (wg odcinków)",
+    "rating_dist": "Dystrybucja ocen",
+    "emotions": "Emocje"
+  },
+  "search": {
+    "title": "Wyszukiwarka",
+    "placeholder": "Wpisz tytuł filmu lub serialu...",
+    "all": "Wszystko",
+    "movies": "Filmy",
+    "series": "Seriale",
+    "searching": "Szukanie...",
+    "no_results": "Brak wyników dla \"{q}\"",
+    "type_series": "Serial",
+    "type_movie": "Film"
+  },
+  "upcoming": {
+    "title": "Nadchodzące",
+    "episodes_tab": "Odcinki",
+    "movies_tab": "Filmy",
+    "no_episodes": "Brak nadchodzących odcinków",
+    "no_movies": "Brak nadchodzących filmów",
+    "group_today": "Dzisiaj",
+    "group_tomorrow": "Jutro",
+    "group_this_week": "Ten tydzień",
+    "group_this_month": "Ten miesiąc",
+    "group_later": "Później"
+  },
+  "notifications": {
+    "title": "Powiadomienia",
+    "mark_all_read": "Oznacz wszystkie jako przeczytane",
+    "empty": "Brak powiadomień"
+  },
+  "person": {
+    "filmography": "Filmografia",
+    "as_character": "jako {character}"
+  },
+  "comments": {
+    "title": "Komentarze",
+    "placeholder": "Napisz komentarz...",
+    "add": "Dodaj",
+    "empty": "Brak komentarzy. Dodaj pierwszy!"
+  },
+  "cast": {
+    "title": "Obsada"
+  },
+  "settings": {
+    "title": "Ustawienia",
+    "theme": "Motyw",
+    "theme_dark": "Ciemny",
+    "theme_midnight": "Północ",
+    "theme_light": "Jasny",
+    "language": "Język",
+    "api_status": "Status API",
+    "active": "Aktywny",
+    "missing": "Brak",
+    "cache_summary": "Cache: {cache} wpisów • {shows} seriali • {movies} filmów",
+    "get": "pobierz",
+    "save_keys": "Zapisz klucze",
+    "saving": "Zapisywanie...",
+    "refresh_metadata": "Odśwież metadane",
+    "refreshing": "Odświeżanie...",
+    "saved": "Zapisano!",
+    "save_error": "Błąd zapisu",
+    "refresh_started": "Odświeżanie metadanych rozpoczęte...",
+    "error": "Błąd",
+    "done_summary": "Zakończone! Zaktualizowano: {updated}, błędów: {errors}",
+    "progress_summary": "Zaktualizowano: {updated}, błędów: {errors}",
+    "help_title": "Jak zdobyć klucze API:",
+    "help_tmdb": "TMDB: Zarejestruj się na themoviedb.org → Ustawienia → API → Utwórz klucz",
+    "help_thetvdb": "TheTVDB: Zarejestruj się na thetvdb.com → Dashboard → API Key",
+    "help_omdb": "OMDb: Wejdź na omdbapi.com/apikey.aspx → Darmowy plan (1000 zapytań/dzień)",
+    "help_fanart": "Fanart.tv: Zarejestruj się na fanart.tv → Get an API Key",
+    "help_scrapers": "Filmweb.pl i FDB.pl nie wymagają klucza API (scraping)."
+  },
+  "emotions": {
+    "shocked": "Zszokowany",
+    "frustrated": "Sfrustrowany",
+    "sad": "Smutny",
+    "reflective": "Zamyślony",
+    "touched": "Poruszony",
+    "amused": "Zadowolony",
+    "bored": "Znudzony",
+    "understood": "Zrozumiany",
+    "thrilled": "Zachwycony",
+    "confused": "Zmieszany",
+    "tense": "Niepewny"
+  },
+  "ratingLabels": {
+    "bad": "Słaby",
+    "ok": "OK",
+    "good": "Dobry",
+    "great": "Świetny",
+    "wow": "WOW"
+  },
+  "ratingPick": {
+    "bad": "1/5 Słaby",
+    "ok": "2/5 OK",
+    "good": "3/5 Dobry",
+    "great": "4/5 Świetny",
+    "wow": "5/5 Wow!"
+  },
+  "statusLabels": {
+    "watching": "Oglądane",
+    "not_started": "Nie zaczęte",
+    "stopped": "Przerwane",
+    "completed": "Ukończone",
+    "waiting_premiere": "Czeka na premierę"
+  },
+  "refreshPhase": {
+    "initializing": "Inicjalizacja...",
+    "updating_shows": "Aktualizacja seriali...",
+    "updating_movies": "Aktualizacja filmów...",
+    "done": "Zakończone!"
+  }
+}

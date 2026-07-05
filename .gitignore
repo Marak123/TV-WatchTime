@@ -1,0 +1,48 @@
+# ─── Secrets & local configuration ───────────────────────────────
+.env
+.env.*
+!.env.example
+config.json
+config.*.json
+!config.example.json
+credentials.json
+*.pem
+
+# ─── Personal data export (NEVER commit) ─────────────────────────
+# Drop your own CSV export here locally; it is ignored on purpose.
+export_data/*
+!export_data/.gitkeep
+!export_data/README.md
+
+# ─── Caches & generated data ─────────────────────────────────────
+tmdb_cache.json
+*.sqlite3
+*.db
+
+# ─── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# ─── Node / frontend build ───────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Editors & OS ────────────────────────────────────────────────
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.bak
+*.log

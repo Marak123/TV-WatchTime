@@ -1,0 +1,210 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "shows": "Shows",
+    "movies": "Movies",
+    "upcoming": "Upcoming",
+    "discover": "Discover",
+    "stats": "Statistics",
+    "search": "Search",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "search_placeholder": "Search shows and movies..."
+  },
+  "common": {
+    "loading": "Loading...",
+    "add": "+ Add",
+    "open": "Open",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "sort": "Sort:",
+    "filter": "Filter...",
+    "min": "min",
+    "episodes_short": "eps",
+    "follow": "Follow",
+    "following": "Following",
+    "watched": "Watched",
+    "mark_watched": "Mark as watched"
+  },
+  "time": {
+    "today": "today",
+    "yesterday": "yesterday",
+    "days_ago": "{n} days ago",
+    "in_days": "in {n} days",
+    "today_short": "Today",
+    "tomorrow": "Tomorrow"
+  },
+  "dashboard": {
+    "next_to_watch": "Next to watch",
+    "recently_watched": "Recently watched",
+    "not_started": "Not started",
+    "movies_to_watch": "Movies to watch",
+    "upcoming_movies": "Upcoming movies",
+    "empty": "Nothing here yet. Add shows and movies using search!"
+  },
+  "shows": {
+    "sort_episodes": "Most watched",
+    "sort_name": "A-Z",
+    "sort_date": "Recently added",
+    "sort_rating": "TMDB rating",
+    "empty": "No shows"
+  },
+  "movies": {
+    "sort_name": "A-Z",
+    "sort_my_rating": "My rating",
+    "sort_tmdb_rating": "TMDB rating",
+    "sort_date_watched": "Watch date",
+    "empty": "No movies"
+  },
+  "showDetail": {
+    "episodes_watched": "{n} episodes watched",
+    "next_episode": "Next episode:",
+    "seasons": "Seasons",
+    "season": "Season {n}",
+    "episodes_progress": "{watched}/{total} episodes",
+    "loading_episodes": "Loading episodes...",
+    "watched_on": "Watched: {date}",
+    "episode": "Episode {n}"
+  },
+  "movieDetail": {
+    "my_rating": "My rating:",
+    "my_emotions": "My emotions:",
+    "director": "Director:",
+    "watched_on": "Watched: {date}",
+    "rewatched": "Watched {n}x",
+    "mark_watched": "Mark as watched"
+  },
+  "discover": {
+    "title": "Discover",
+    "trending": "Trending",
+    "popular": "Popular",
+    "more_trending": "More trending"
+  },
+  "stats": {
+    "title": "Statistics",
+    "shows": "Shows",
+    "followed": "Followed",
+    "episodes": "Episodes",
+    "watch_time": "Watch time",
+    "movies": "Movies",
+    "watched": "Watched",
+    "rewatched": "Rewatched",
+    "status_title": "Show status",
+    "top_genres": "Top genres",
+    "top_shows": "Top shows (by episodes)",
+    "rating_dist": "Rating distribution",
+    "emotions": "Emotions"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Enter a movie or show title...",
+    "all": "All",
+    "movies": "Movies",
+    "series": "Shows",
+    "searching": "Searching...",
+    "no_results": "No results for \"{q}\"",
+    "type_series": "Show",
+    "type_movie": "Movie"
+  },
+  "upcoming": {
+    "title": "Upcoming",
+    "episodes_tab": "Episodes",
+    "movies_tab": "Movies",
+    "no_episodes": "No upcoming episodes",
+    "no_movies": "No upcoming movies",
+    "group_today": "Today",
+    "group_tomorrow": "Tomorrow",
+    "group_this_week": "This week",
+    "group_this_month": "This month",
+    "group_later": "Later"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "mark_all_read": "Mark all as read",
+    "empty": "No notifications"
+  },
+  "person": {
+    "filmography": "Filmography",
+    "as_character": "as {character}"
+  },
+  "comments": {
+    "title": "Comments",
+    "placeholder": "Write a comment...",
+    "add": "Add",
+    "empty": "No comments yet. Be the first!"
+  },
+  "cast": {
+    "title": "Cast"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "theme_dark": "Dark",
+    "theme_midnight": "Midnight",
+    "theme_light": "Light",
+    "language": "Language",
+    "api_status": "API status",
+    "active": "Active",
+    "missing": "Missing",
+    "cache_summary": "Cache: {cache} entries • {shows} shows • {movies} movies",
+    "get": "get",
+    "save_keys": "Save keys",
+    "saving": "Saving...",
+    "refresh_metadata": "Refresh metadata",
+    "refreshing": "Refreshing...",
+    "saved": "Saved!",
+    "save_error": "Save error",
+    "refresh_started": "Metadata refresh started...",
+    "error": "Error",
+    "done_summary": "Done! Updated: {updated}, errors: {errors}",
+    "progress_summary": "Updated: {updated}, errors: {errors}",
+    "help_title": "How to get API keys:",
+    "help_tmdb": "TMDB: Sign up at themoviedb.org → Settings → API → Create key",
+    "help_thetvdb": "TheTVDB: Sign up at thetvdb.com → Dashboard → API Key",
+    "help_omdb": "OMDb: Go to omdbapi.com/apikey.aspx → Free plan (1000 requests/day)",
+    "help_fanart": "Fanart.tv: Sign up at fanart.tv → Get an API Key",
+    "help_scrapers": "Filmweb.pl and FDB.pl need no API key (scraping)."
+  },
+  "emotions": {
+    "shocked": "Shocked",
+    "frustrated": "Frustrated",
+    "sad": "Sad",
+    "reflective": "Reflective",
+    "touched": "Touched",
+    "amused": "Amused",
+    "bored": "Bored",
+    "understood": "Understood",
+    "thrilled": "Thrilled",
+    "confused": "Confused",
+    "tense": "Tense"
+  },
+  "ratingLabels": {
+    "bad": "Bad",
+    "ok": "OK",
+    "good": "Good",
+    "great": "Great",
+    "wow": "WOW"
+  },
+  "ratingPick": {
+    "bad": "1/5 Bad",
+    "ok": "2/5 OK",
+    "good": "3/5 Good",
+    "great": "4/5 Great",
+    "wow": "5/5 Wow!"
+  },
+  "statusLabels": {
+    "watching": "Watching",
+    "not_started": "Not started",
+    "stopped": "Stopped",
+    "completed": "Completed",
+    "waiting_premiere": "Waiting for premiere"
+  },
+  "refreshPhase": {
+    "initializing": "Initializing...",
+    "updating_shows": "Updating shows...",
+    "updating_movies": "Updating movies...",
+    "done": "Done!"
+  }
+}

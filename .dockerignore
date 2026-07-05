@@ -1,0 +1,30 @@
+# Keep the build context small and free of secrets/artifacts.
+.git
+.gitignore
+.claude
+.idea
+.vscode
+
+# Secrets & local config
+.env
+.env.*
+config.json
+config.*.json
+credentials.json
+
+# Personal data export
+export_data
+
+# Caches & artifacts
+tmdb_cache.json
+__pycache__
+*.py[cod]
+*.egg-info
+*.sqlite3
+*.db
+*.log
+
+# Node modules & prebuilt frontend (rebuilt inside the image)
+node_modules
+frontend/node_modules
+frontend/dist
